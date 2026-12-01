@@ -1,0 +1,57 @@
+# The corpus the card retrieves from.
+# Rule: every line must be true and match your CV word for word.
+# Keep `tag` <= 18 characters and `text` <= 64 characters so it fits on one line of the card.
+
+query: "who is priyanthan theverasa and what does he build?"
+top_k: 4
+
+# Static one-liner shown under the retrieved chunks. Written by you, not generated.
+summary: "Builds and measures LLM systems in Python and C++."
+
+documents:
+  - id: syncyr-role
+    tag: "[syncyr]"
+    text: "AI Engineer: LLM governance service, RAG continuity, evals"
+    url: "https://www.linkedin.com/in/priyanthan-theverasa-632975107/"
+
+  - id: syncyr-evals
+    tag: "[eval-harness]"
+    text: "Cross-provider LLM eval harness: drift, recovery, stability"
+    url: "https://www.linkedin.com/in/priyanthan-theverasa-632975107/"
+
+  - id: syncyr-deploy
+    tag: "[deploy]"
+    text: "FastAPI services on AWS with Docker, behind Zero Trust"
+    url: "https://www.linkedin.com/in/priyanthan-theverasa-632975107/"
+
+  - id: rag-twice
+    tag: "[rag-twice]"
+    text: "Python vs C++ RAG orchestration: p50 ~165 µs over 50 queries"
+    url: "https://github.com/priyanthan11/rag-twice"
+
+  - id: threat-detection
+    tag: "[threat-detection]"
+    text: "21-class YOLO11 detector, ~184k images from 5 datasets"
+    url: "https://github.com/priyanthan11/unified-threat-detection"
+
+  - id: biomed-rag
+    tag: "[biomed-rag]"
+    text: "BioBERT NER on 50k+ PubMed abstracts; FAISS + LLM QA"
+    # TODO: replace with the real repo URL once it is public
+    url: "https://github.com/priyanthan11?tab=repositories"
+
+  - id: uav-swarm
+    tag: "[uav-swarm]"
+    text: "Decentralised multi-UAV search and rescue, YOLOv8 detection"
+    # TODO: replace with the real repo URL once it is public
+    url: "https://github.com/priyanthan11?tab=repositories"
+
+  - id: education
+    tag: "[education]"
+    text: "First Class BSc Computer Science (AI), Uni of Hertfordshire"
+    url: "https://www.linkedin.com/in/priyanthan-theverasa-632975107/"
+
+  - id: stack
+    tag: "[stack]"
+    text: "Python, C++, FastAPI, LangGraph, FAISS, PyTorch, Ollama"
+    url: "https://github.com/priyanthan11"

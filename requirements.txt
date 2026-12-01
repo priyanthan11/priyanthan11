@@ -1,0 +1,5 @@
+# CPU-only PyTorch keeps the Actions install small (the default Linux wheel ships CUDA, ~2 GB).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence-transformers>=3.0
+pyyaml>=6.0
