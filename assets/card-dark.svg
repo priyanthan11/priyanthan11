@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="322" viewBox="0 0 880 322" role="img" aria-labelledby="title">
+<title id="title">Priyanthan Theverasa, AI Engineer: retrieval trace of his work</title>
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 14px; white-space: pre; }
+  .l { opacity: 0; animation: reveal .45s ease-out forwards; }
+  .bar { transform-box: fill-box; transform-origin: left; animation: grow .8s ease-out .6s both; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @media (prefers-reduced-motion: reduce) { .l, .bar { animation: none; opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="879" height="321" rx="10" fill="#0d1117" stroke="#30363d"/>
+<g class="l" style="animation-delay:0.00s"><text x="28" y="46" fill="#8b949e">priyanthan11@github:~$ python build_card.py</text></g>
+<g class="l" style="animation-delay:0.12s"><text x="28" y="76" fill="#58a6ff">query     ›</text><text x="140" y="76" fill="#e6edf3">"who is priyanthan theverasa and what does he build?"</text></g>
+<g class="l" style="animation-delay:0.24s"><text x="28" y="100" fill="#58a6ff">retriever ›</text><text x="140" y="100" fill="#8b949e">all-MiniLM-L6-v2 · cosine · top_k=4 of 9 chunks</text></g>
+<g class="l" style="animation-delay:0.36s"><text x="28" y="130" fill="#3fb950">0.16</text><rect x="76" y="119" width="80" height="10" rx="2" fill="#21262d"/><rect class="bar" x="76" y="119" width="13" height="10" rx="2" fill="#238636"/><text x="168" y="130" fill="#d2a8ff">[stack]</text><text x="324" y="130" fill="#e6edf3">Python, C++, FastAPI, LangGraph, FAISS, PyTorch, Ollama</text></g>
+<g class="l" style="animation-delay:0.48s"><text x="28" y="154" fill="#3fb950">0.12</text><rect x="76" y="143" width="80" height="10" rx="2" fill="#21262d"/><rect class="bar" x="76" y="143" width="10" height="10" rx="2" fill="#238636"/><text x="168" y="154" fill="#d2a8ff">[biomed-rag]</text><text x="324" y="154" fill="#e6edf3">BioBERT NER on 50k+ PubMed abstracts; FAISS + LLM QA</text></g>
+<g class="l" style="animation-delay:0.60s"><text x="28" y="178" fill="#3fb950">0.11</text><rect x="76" y="167" width="80" height="10" rx="2" fill="#21262d"/><rect class="bar" x="76" y="167" width="9" height="10" rx="2" fill="#238636"/><text x="168" y="178" fill="#d2a8ff">[education]</text><text x="324" y="178" fill="#e6edf3">First Class BSc Computer Science (AI), Uni of Hertfordshire</text></g>
+<g class="l" style="animation-delay:0.72s"><text x="28" y="202" fill="#3fb950">0.11</text><rect x="76" y="191" width="80" height="10" rx="2" fill="#21262d"/><rect class="bar" x="76" y="191" width="9" height="10" rx="2" fill="#238636"/><text x="168" y="202" fill="#d2a8ff">[syncyr]</text><text x="324" y="202" fill="#e6edf3">AI Engineer: LLM governance service, RAG continuity, evals</text></g>
+<g class="l" style="animation-delay:0.84s"><text x="28" y="232" fill="#58a6ff">summary   ›</text><text x="140" y="232" fill="#e6edf3">Builds and measures LLM systems in Python and C++.</text></g>
+<g class="l" style="animation-delay:0.96s"><text x="28" y="256" fill="#58a6ff">github    ›</text><text x="140" y="256" fill="#e6edf3">repos 49 · stars 1 · followers 4 · contributions (1y) 65</text></g>
+<g class="l" style="animation-delay:1.08s"><text x="28" y="280" fill="#58a6ff">updated   ›</text><text x="140" y="280" fill="#8b949e">2026-12-01 · rebuilt daily by GitHub Actions</text></g>
+</svg>
